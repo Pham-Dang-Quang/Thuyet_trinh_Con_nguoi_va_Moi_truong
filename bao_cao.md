@@ -8,7 +8,7 @@ Báo cáo này tập trung trả lời câu hỏi: **AI đã làm thay đổi s�
 
 Luận điểm chính: **AI có thể hỗ trợ quá trình sáng tạo, nhưng không nên được công nhận như một chủ thể sáng tạo ngang hàng với con người, đặc biệt trong những lĩnh vực sáng tạo đỉnh cao vốn đề cao tài năng, tay nghề, tri thức chuyên môn và quá trình rèn luyện của nghệ sĩ. AI có thể mở rộng năng lực của con người, nhưng cũng tạo ra nguy cơ hạ thấp chuẩn mực sáng tạo, làm mờ công sức nghề nghiệp và biến sản phẩm có vẻ hoàn chỉnh thành thứ được công nhận quá dễ dàng.**
 
-“Giữ nguyên giá trị” không có nghĩa là giữ nguyên cách sáng tạo thủ công như trước. Nó có nghĩa là bảo vệ những yếu tố khiến một sản phẩm mới thực sự có ý nghĩa: tính mới, tính chủ đích, tính giá trị và khả năng tạo nghĩa.
+“Giữ nguyên giá trị” không có nghĩa là giữ nguyên cách sáng tạo thủ công như trước. Nó có nghĩa là bảo vệ những yếu tố khiến một sản phẩm mới thực sự có ý nghĩa: tính mới, tính chủ đích, tính giá trị, khả năng tạo nghĩa và sự tôn vinh năng lực chuyên môn của người sáng tạo.
 
 ## I. Khái niệm và quan điểm nền tảng
 
